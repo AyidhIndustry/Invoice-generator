@@ -321,7 +321,7 @@ export const InvoicePrintable = forwardRef<HTMLDivElement, Props>(
                     </td>
 
                     <td className="border border-black p-1 text-center align-top">
-                      {grandTotal}
+                      {Number.isFinite(grandTotal) ? nf.format(grandTotal) : ''}
                     </td>
                   </tr>
                 )
