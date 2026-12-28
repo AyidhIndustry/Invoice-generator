@@ -1,7 +1,7 @@
 import React from 'react'
-import QRCode from 'react-qr-code'
 import { Invoice } from '@/schemas/invoice.schema'
 import { buildInvoiceQrPayload, QRBuildOptions } from '@/lib/build-invoice-qr'
+import { buildQrImage } from '@/lib/qr-image'
 
 type Props = {
   invoice: Invoice
@@ -23,8 +23,13 @@ export default function InvoiceQRCode({
   return (
     <div className={`flex flex-col items-center ${className}`}>
       <div className="p-1 border border-black inline-block">
-        {/* No white fill: mobile dark mode recolours fills and hurts scanning. */}
-        <QRCode value={payload} size={size} bgColor="transparent" />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={buildQrImage(payload)}
+          width={size}
+          height={size}
+          alt="Invoice QR code"
+        />
       </div>
     </div>
   )
