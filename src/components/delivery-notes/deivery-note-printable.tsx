@@ -56,7 +56,7 @@ export const DeliveryNotePrintable = forwardRef<HTMLDivElement, Props>(
 
         <hr className="h-0.5 bg-yellow-400 my-1" />
 
-        <div className="bg-gray-200 p-2 text-center mb-1">
+        <div className="border border-black p-2 text-center mb-1">
           <h3 className='text-lg font-semibold'>
            Delivery Note
           </h3>
@@ -69,7 +69,7 @@ export const DeliveryNotePrintable = forwardRef<HTMLDivElement, Props>(
             <col className="w-[35%]" />
           </colgroup>
           <thead>
-            <tr className="bg-gray-200">
+            <tr>
               <th
                 className="border border-black p-1 text-center align-top font-semibold "
                 colSpan={2}
@@ -252,7 +252,7 @@ export const DeliveryNotePrintable = forwardRef<HTMLDivElement, Props>(
           </tbody>
         </table>
 
-        <div className="bg-gray-200 p-2 text-center mb-1">
+        <div className="border border-black p-2 text-center mb-1">
           <h3>شكرا لزيارتكم</h3>
         </div>
 

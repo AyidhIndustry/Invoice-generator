@@ -45,6 +45,8 @@
 }
 
 :root {
+  /* Opt out of browser-forced dark mode, which also recolours printed PDFs. */
+  color-scheme: only light;
   --radius: 0.625rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);

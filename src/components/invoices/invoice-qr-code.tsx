@@ -22,8 +22,9 @@ export default function InvoiceQRCode({
   const payload = buildInvoiceQrPayload(invoice, payloadOptions)
   return (
     <div className={`flex flex-col items-center ${className}`}>
-      <div className="bg-white p-1 border border-black inline-block">
-        <QRCode value={payload} size={size} />
+      <div className="p-1 border border-black inline-block">
+        {/* No white fill: mobile dark mode recolours fills and hurts scanning. */}
+        <QRCode value={payload} size={size} bgColor="transparent" />
       </div>
     </div>
   )

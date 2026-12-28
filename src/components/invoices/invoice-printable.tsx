@@ -51,7 +51,7 @@ export const InvoicePrintable = forwardRef<HTMLDivElement, Props>(
 
         <hr className="h-0.5 bg-yellow-400 my-1" />
 
-        <div className="bg-gray-200 flex-col flex gap-1 justify-center items-center p-1 font-semibold mb-1 text-center relative">
+        <div className="border border-black flex-col flex gap-1 justify-center items-center p-1 font-semibold mb-1 text-center relative">
           <h2 className="text-sm">
             Ayidh Mohammed Ayidh Al-Dossary Industrial Workshop
           </h2>
@@ -403,7 +403,7 @@ export const InvoicePrintable = forwardRef<HTMLDivElement, Props>(
             <tr>
               <th
                 colSpan={3}
-                className="bg-gray-200 border border-black p-1 text-center font-bold"
+                className="border border-black p-1 text-center font-bold"
               >
                 BANK DETAILS / تفاصيل البنك
               </th>

@@ -47,7 +47,7 @@ export const MaintenanceReportPrintable = forwardRef<HTMLDivElement, Props>(
 
         <hr className="h-0.5 bg-yellow-400 my-1" />
 
-        <div className="bg-gray-200 flex-col flex gap-1 justify-center items-center p-1 font-semibold mb-1 text-center relative">
+        <div className="border border-black flex-col flex gap-1 justify-center items-center p-1 font-semibold mb-1 text-center relative">
           <h2 className="text-sm">
             Ayidh Mohammed Ayidh Al-Dossary Industrial Workshop
           </h2>
@@ -63,7 +63,7 @@ export const MaintenanceReportPrintable = forwardRef<HTMLDivElement, Props>(
             <col className="w-[35%]" />
           </colgroup>
           <thead>
-            <tr className="bg-gray-200">
+            <tr>
               <th
                 className="border border-black p-1 text-center align-top font-semibold "
                 colSpan={2}
